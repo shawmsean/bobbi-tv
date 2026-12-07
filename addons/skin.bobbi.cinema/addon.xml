@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="skin.bobbi.cinema" version="0.1.60" name="bobbi TV" provider-name="bobbi TV">
+<addon id="skin.bobbi.cinema" version="0.1.61" name="bobbi TV" provider-name="bobbi TV">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0" />
 		<import addon="script.bobbi.setup" version="0.1.16" />
@@ -14,7 +14,7 @@
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>
 			</assets>
-		<news>Private new-UI candidate. Original fonts, icon glyphs and eight interface sounds restored; legacy updater and remote scripts remain disabled.</news>
+		<news>0.1.61: Verified compatible with Kodi 22 (Piers) as well as Kodi 21 (Omega); xbmc.gui 5.17 minimum kept so both install. Previous: private new-UI candidate with original fonts, icon glyphs and eight interface sounds restored; legacy updater and remote scripts remain disabled.</news>
 		<summary lang="zh_CN">波比TV：独立家庭影院皮肤，简洁导航、大海报和中文优先。</summary>
 		<summary lang="zh_TW">波比TV：獨立家庭影院面板。</summary>
 		<description lang="zh_CN">波比TV 家庭影院：浏览海报、查看影片详情、手动选择片源，使用字幕、音轨和剧集播放控制。</description>
