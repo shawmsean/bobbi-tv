@@ -815,7 +815,15 @@ msgctxt "#32000"
 msgid "Bobbi TV"
 msgstr ""
 
+msgctxt "#31047"
+msgid "Bobbi TV"
+msgstr ""
+
 msgctxt "#32001"
+msgid "Home"
+msgstr ""
+
+msgctxt "#31062"
 msgid "Home"
 msgstr ""
 
@@ -823,7 +831,15 @@ msgctxt "#32002"
 msgid "TV Shows"
 msgstr ""
 
+msgctxt "#31063"
+msgid "TV Shows"
+msgstr ""
+
 msgctxt "#32003"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#31064"
 msgid "Movies"
 msgstr ""
 
@@ -831,7 +847,15 @@ msgctxt "#32004"
 msgid "Anime"
 msgstr ""
 
+msgctxt "#31065"
+msgid "Anime"
+msgstr ""
+
 msgctxt "#32005"
+msgid "My Library"
+msgstr ""
+
+msgctxt "#31066"
 msgid "My Library"
 msgstr ""
 
@@ -839,7 +863,15 @@ msgctxt "#32006"
 msgid "Continue Watching"
 msgstr ""
 
+msgctxt "#31067"
+msgid "Continue Watching"
+msgstr ""
+
 msgctxt "#32007"
+msgid "Poster Catalog"
+msgstr ""
+
+msgctxt "#31068"
 msgid "Poster Catalog"
 msgstr ""
 
@@ -847,7 +879,15 @@ msgctxt "#32008"
 msgid "Saved Views"
 msgstr ""
 
+msgctxt "#31069"
+msgid "Saved Views"
+msgstr ""
+
 msgctxt "#32009"
+msgid "Cloud & Shares"
+msgstr ""
+
+msgctxt "#31070"
 msgid "Cloud & Shares"
 msgstr ""
 
@@ -855,7 +895,15 @@ msgctxt "#32010"
 msgid "Media Servers"
 msgstr ""
 
+msgctxt "#31071"
+msgid "Media Servers"
+msgstr ""
+
 msgctxt "#32011"
+msgid "Favourites"
+msgstr ""
+
+msgctxt "#31072"
 msgid "Favourites"
 msgstr ""
 
@@ -863,7 +911,15 @@ msgctxt "#32012"
 msgid "Search"
 msgstr ""
 
+msgctxt "#31073"
+msgid "Search"
+msgstr ""
+
 msgctxt "#32013"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#31074"
 msgid "Settings"
 msgstr ""
 
@@ -871,7 +927,15 @@ msgctxt "#32014"
 msgid "Tools & Power"
 msgstr ""
 
+msgctxt "#31075"
+msgid "Tools & Power"
+msgstr ""
+
 msgctxt "#32015"
+msgid "Tools"
+msgstr ""
+
+msgctxt "#31052"
 msgid "Tools"
 msgstr ""
 
@@ -879,7 +943,15 @@ msgctxt "#32030"
 msgid "Continue Watching"
 msgstr ""
 
+msgctxt "#31053"
+msgid "Continue Watching"
+msgstr ""
+
 msgctxt "#32031"
+msgid "Emby Continue Watching"
+msgstr ""
+
+msgctxt "#31054"
 msgid "Emby Continue Watching"
 msgstr ""
 
@@ -887,7 +959,15 @@ msgctxt "#32032"
 msgid "Emby Recently Added"
 msgstr ""
 
+msgctxt "#31060"
+msgid "Emby Recently Added"
+msgstr ""
+
 msgctxt "#32033"
+msgid "Popular TV Shows"
+msgstr ""
+
+msgctxt "#31076"
 msgid "Popular TV Shows"
 msgstr ""
 
@@ -895,7 +975,15 @@ msgctxt "#32034"
 msgid "Popular Movies"
 msgstr ""
 
+msgctxt "#31077"
+msgid "Popular Movies"
+msgstr ""
+
 msgctxt "#32035"
+msgid "Seasonal Anime"
+msgstr ""
+
+msgctxt "#31078"
 msgid "Seasonal Anime"
 msgstr ""
 
@@ -903,7 +991,15 @@ msgctxt "#32036"
 msgid "Anime Movies"
 msgstr ""
 
+msgctxt "#31079"
+msgid "Anime Movies"
+msgstr ""
+
 msgctxt "#32037"
+msgid "My Library"
+msgstr ""
+
+msgctxt "#31080"
 msgid "My Library"
 msgstr ""
 
@@ -911,7 +1007,15 @@ msgctxt "#32040"
 msgid "Loading catalog…"
 msgstr ""
 
+msgctxt "#31081"
+msgid "Loading catalog…"
+msgstr ""
+
 msgctxt "#32041"
+msgid "Catalog temporarily unavailable"
+msgstr ""
+
+msgctxt "#31082"
 msgid "Catalog temporarily unavailable"
 msgstr ""
 
@@ -919,7 +1023,15 @@ msgctxt "#32042"
 msgid "Open My Library or Tools to configure accounts, cloud shares, or spaces"
 msgstr ""
 
+msgctxt "#31083"
+msgid "Open My Library or Tools to configure accounts, cloud shares, or spaces"
+msgstr ""
+
 msgctxt "#32043"
+msgid "Open My Library"
+msgstr ""
+
+msgctxt "#31084"
 msgid "Open My Library"
 msgstr ""
 
@@ -927,7 +1039,15 @@ msgctxt "#32044"
 msgid "Reset Default Rails"
 msgstr ""
 
+msgctxt "#31086"
+msgid "Reset Default Rails"
+msgstr ""
+
 msgctxt "#32045"
+msgid "Select to open  ·  Add or manage cloud & NAS in My Library"
+msgstr ""
+
+msgctxt "#31087"
 msgid "Select to open  ·  Add or manage cloud & NAS in My Library"
 msgstr ""
 
@@ -935,7 +1055,15 @@ msgctxt "#32046"
 msgid "Select to resume"
 msgstr ""
 
+msgctxt "#31088"
+msgid "Select to resume"
+msgstr ""
+
 msgctxt "#32047"
+msgid "Select to view"
+msgstr ""
+
+msgctxt "#31089"
 msgid "Select to view"
 msgstr ""
 
@@ -943,7 +1071,15 @@ msgctxt "#32048"
 msgid "Watched"
 msgstr ""
 
+msgctxt "#31090"
+msgid "Watched"
+msgstr ""
+
 msgctxt "#32049"
+msgid "Resume"
+msgstr ""
+
+msgctxt "#31091"
 msgid "Resume"
 msgstr ""
 
@@ -951,7 +1087,15 @@ msgctxt "#32050"
 msgid "Open"
 msgstr ""
 
+msgctxt "#31092"
+msgid "Open"
+msgstr ""
+
 msgctxt "#32051"
+msgid "Play"
+msgstr ""
+
+msgctxt "#31093"
 msgid "Play"
 msgstr ""
 
@@ -959,7 +1103,15 @@ msgctxt "#32052"
 msgid "Series"
 msgstr ""
 
+msgctxt "#31094"
+msgid "Series"
+msgstr ""
+
 msgctxt "#32053"
+msgid "Movie"
+msgstr ""
+
+msgctxt "#31095"
 msgid "Movie"
 msgstr ""
 
@@ -967,7 +1119,15 @@ msgctxt "#32054"
 msgid "Showing cached list · Browse normally"
 msgstr ""
 
+msgctxt "#31096"
+msgid "Showing cached list · Browse normally"
+msgstr ""
+
 msgctxt "#32055"
+msgid "Loading watch history…"
+msgstr ""
+
+msgctxt "#31097"
 msgid "Loading watch history…"
 msgstr ""
 
@@ -975,7 +1135,15 @@ msgctxt "#32056"
 msgid "View More"
 msgstr ""
 
+msgctxt "#31098"
+msgid "View More"
+msgstr ""
+
 msgctxt "#32057"
+msgid "Specials"
+msgstr ""
+
+msgctxt "#31099"
 msgid "Specials"
 msgstr ""
 
@@ -983,7 +1151,15 @@ msgctxt "#32058"
 msgid "Load Failed"
 msgstr ""
 
+msgctxt "#31100"
+msgid "Load Failed"
+msgstr ""
+
 msgctxt "#32059"
+msgid "Press OK to reload"
+msgstr ""
+
+msgctxt "#31105"
 msgid "Press OK to reload"
 msgstr ""
 
@@ -991,7 +1167,15 @@ msgctxt "#32060"
 msgid "Loading…"
 msgstr ""
 
+msgctxt "#31121"
+msgid "Loading…"
+msgstr ""
+
 msgctxt "#32061"
+msgid "Nothing here yet"
+msgstr ""
+
+msgctxt "#31123"
 msgid "Nothing here yet"
 msgstr ""
 
@@ -999,11 +1183,23 @@ msgctxt "#32062"
 msgid "Press Back to return"
 msgstr ""
 
+msgctxt "#31127"
+msgid "Press Back to return"
+msgstr ""
+
 msgctxt "#32063"
 msgid "Press Back to return, or Left to switch spaces"
 msgstr ""
 
+msgctxt "#31130"
+msgid "Press Back to return, or Left to switch spaces"
+msgstr ""
+
 msgctxt "#32064"
+msgid "Switch Space / Back"
+msgstr ""
+
+msgctxt "#31131"
 msgid "Switch Space / Back"
 msgstr ""
 
@@ -1059,7 +1255,15 @@ msgctxt "#32082"
 msgid "UI Language & Region"
 msgstr ""
 
+msgctxt "#31133"
+msgid "UI Language & Region"
+msgstr ""
+
 msgctxt "#32083"
+msgid "Display Fit & Overscan Check"
+msgstr ""
+
+msgctxt "#31137"
 msgid "Display Fit & Overscan Check"
 msgstr ""
 
@@ -1071,11 +1275,23 @@ msgctxt "#32085"
 msgid "Skin, Fonts & Screensaver"
 msgstr ""
 
+msgctxt "#31138"
+msgid "Skin, Fonts & Screensaver"
+msgstr ""
+
 msgctxt "#32086"
 msgid "Manage Sidebar Spaces"
 msgstr ""
 
+msgctxt "#31139"
+msgid "Manage Sidebar Spaces"
+msgstr ""
+
 msgctxt "#32087"
+msgid "Manage Home Rails"
+msgstr ""
+
+msgctxt "#31141"
 msgid "Manage Home Rails"
 msgstr ""
 
@@ -1095,11 +1311,19 @@ msgctxt "#32091"
 msgid "Kodi Player & Track Defaults"
 msgstr ""
 
+msgctxt "#31150"
+msgid "Kodi Player & Track Defaults"
+msgstr ""
+
 msgctxt "#32092"
 msgid "OSD & Dolby Vision VS10"
 msgstr ""
 
 msgctxt "#32093"
+msgid "Original Audio & Chinese Subtitle Guide"
+msgstr ""
+
+msgctxt "#31151"
 msgid "Original Audio & Chinese Subtitle Guide"
 msgstr ""
 
@@ -1111,7 +1335,15 @@ msgctxt "#32095"
 msgid "Kodi Media & Scraper Preferences"
 msgstr ""
 
+msgctxt "#31152"
+msgid "Kodi Media & Scraper Preferences"
+msgstr ""
+
 msgctxt "#32096"
+msgid "Open Accounts & Sources Hub"
+msgstr ""
+
+msgctxt "#31153"
 msgid "Open Accounts & Sources Hub"
 msgstr ""
 
@@ -1119,11 +1351,23 @@ msgctxt "#32097"
 msgid "Remote Control, Yatse & LAN Services"
 msgstr ""
 
+msgctxt "#31154"
+msgid "Remote Control, Yatse & LAN Services"
+msgstr ""
+
 msgctxt "#32098"
 msgid "BT Playback Engine & Helper Pairing"
 msgstr ""
 
+msgctxt "#31155"
+msgid "BT Playback Engine & Helper Pairing"
+msgstr ""
+
 msgctxt "#32099"
+msgid "Cloud Direct & Transport Parameters"
+msgstr ""
+
+msgctxt "#31156"
 msgid "Cloud Direct & Transport Parameters"
 msgstr ""
 
@@ -1135,6 +1379,10 @@ msgctxt "#32101"
 msgid "Updates, Recovery & Storage Cleanup"
 msgstr ""
 
+msgctxt "#31157"
+msgid "Updates, Recovery & Storage Cleanup"
+msgstr ""
+
 msgctxt "#32102"
 msgid "Cache, Backup & Release Notes"
 msgstr ""
@@ -1143,7 +1391,15 @@ msgctxt "#32103"
 msgid "Diagnostics & Player Check"
 msgstr ""
 
+msgctxt "#31158"
+msgid "Diagnostics & Player Check"
+msgstr ""
+
 msgctxt "#32104"
+msgid "Installed Add-ons & Repositories"
+msgstr ""
+
+msgctxt "#31159"
 msgid "Installed Add-ons & Repositories"
 msgstr ""
 
@@ -1151,7 +1407,15 @@ msgctxt "#32105"
 msgid "System Display, Audio Output & Input"
 msgstr ""
 
+msgctxt "#31160"
+msgid "System Display, Audio Output & Input"
+msgstr ""
+
 msgctxt "#32106"
+msgid "System Information"
+msgstr ""
+
+msgctxt "#31161"
 msgid "System Information"
 msgstr ""
 
@@ -1163,7 +1427,15 @@ msgctxt "#32110"
 msgid "Appearance & Interaction"
 msgstr ""
 
+msgctxt "#31162"
+msgid "Appearance & Interaction"
+msgstr ""
+
 msgctxt "#32111"
+msgid "Reduce Motion"
+msgstr ""
+
+msgctxt "#31163"
 msgid "Reduce Motion"
 msgstr ""
 
@@ -1171,7 +1443,15 @@ msgctxt "#32112"
 msgid "Navigation & Liquid Glass"
 msgstr ""
 
+msgctxt "#31164"
+msgid "Navigation & Liquid Glass"
+msgstr ""
+
 msgctxt "#32113"
+msgid "Top Capsule Navigation"
+msgstr ""
+
+msgctxt "#31165"
 msgid "Top Capsule Navigation"
 msgstr ""
 
@@ -1179,7 +1459,15 @@ msgctxt "#32114"
 msgid "Liquid Glass"
 msgstr ""
 
+msgctxt "#31166"
+msgid "Liquid Glass"
+msgstr ""
+
 msgctxt "#32115"
+msgid "Spaces & Home Rails"
+msgstr ""
+
+msgctxt "#31167"
 msgid "Spaces & Home Rails"
 msgstr ""
 
@@ -1187,7 +1475,15 @@ msgctxt "#32116"
 msgid "Playback & OSD"
 msgstr ""
 
+msgctxt "#31168"
+msgid "Playback & OSD"
+msgstr ""
+
 msgctxt "#32117"
+msgid "Auto-Hide OSD Controls"
+msgstr ""
+
+msgctxt "#31169"
 msgid "Auto-Hide OSD Controls"
 msgstr ""
 
@@ -1195,7 +1491,15 @@ msgctxt "#32118"
 msgid "Auto HDR/DV to SDR on SDR TVs"
 msgstr ""
 
+msgctxt "#31170"
+msgid "Auto HDR/DV to SDR on SDR TVs"
+msgstr ""
+
 msgctxt "#32119"
+msgid "Back Key Stops Playback Directly"
+msgstr ""
+
+msgctxt "#31171"
 msgid "Back Key Stops Playback Directly"
 msgstr ""
 
@@ -1203,7 +1507,15 @@ msgctxt "#32120"
 msgid "Default is a collapsible left Liquid Glass sidebar. Turning this on switches to a centered top glass capsule and reloads the skin."
 msgstr ""
 
+msgctxt "#31172"
+msgid "Default is a collapsible left Liquid Glass sidebar. Turning this on switches to a centered top glass capsule and reloads the skin."
+msgstr ""
+
 msgctxt "#32121"
+msgid "Uses classic surfaces until live glass can be drawn. Turning off restores classic immediately."
+msgstr ""
+
+msgctxt "#31173"
 msgid "Uses classic surfaces until live glass can be drawn. Turning off restores classic immediately."
 msgstr ""
 
@@ -1211,7 +1523,15 @@ msgctxt "#32122"
 msgid "Reorder or show/hide the 8 Home rails. Saved in current profile skin settings without rewriting skin XML; recovery actions stay reachable if all rails are hidden."
 msgstr ""
 
+msgctxt "#31174"
+msgid "Reorder or show/hide the 8 Home rails. Saved in current profile skin settings without rewriting skin XML; recovery actions stay reachable if all rails are hidden."
+msgstr ""
+
 msgctxt "#32123"
+msgid "Add, hide, or reorder navigation spaces across both SideNav and TopNav. Home stays fixed first, and Tools & Power remains reachable even if all optional spaces are hidden."
+msgstr ""
+
+msgctxt "#31175"
 msgid "Add, hide, or reorder navigation spaces across both SideNav and TopNav. Home stays fixed first, and Tools & Power remains reachable even if all optional spaces are hidden."
 msgstr ""
 
@@ -1219,7 +1539,15 @@ msgctxt "#32124"
 msgid "Inspect live GUI resolution, HDMI output mode, Skin Zoom, and TV Just Scan overscan guidance without automatically modifying calibration."
 msgstr ""
 
+msgctxt "#31176"
+msgid "Inspect live GUI resolution, HDMI output mode, Skin Zoom, and TV Just Scan overscan guidance without automatically modifying calibration."
+msgstr ""
+
 msgctxt "#32125"
+msgid "Disable focus zoom, panel slide-in, and page fade transitions while keeping focus capsules and active state badges intact."
+msgstr ""
+
+msgctxt "#31177"
 msgid "Disable focus zoom, panel slide-in, and page fade transitions while keeping focus capsules and active state badges intact."
 msgstr ""
 
@@ -1227,7 +1555,15 @@ msgctxt "#32126"
 msgid "Hide OSD after 5 seconds of inactivity during playback; stays open while subtitle, audio, or settings sheets are visible."
 msgstr ""
 
+msgctxt "#31178"
+msgid "Hide OSD after 5 seconds of inactivity during playback; stays open while subtitle, audio, or settings sheets are visible."
+msgstr ""
+
 msgctxt "#32127"
+msgid "Automatically apply VS10 to SDR conversion for HDR, HLG, and Dolby Vision media when connected to an SDR display."
+msgstr ""
+
+msgctxt "#31179"
 msgid "Automatically apply VS10 to SDR conversion for HDR, HLG, and Dolby Vision media when connected to an SDR display."
 msgstr ""
 
@@ -1235,7 +1571,15 @@ msgctxt "#32128"
 msgid "Applies only to remotes mapped to the confirm-stop bridge. On Yatse and standard keymaps, Back dismisses the OSD while Stop ends playback."
 msgstr ""
 
+msgctxt "#31180"
+msgid "Applies only to remotes mapped to the confirm-stop bridge. On Yatse and standard keymaps, Back dismisses the OSD while Stop ends playback."
+msgstr ""
+
 msgctxt "#32129"
+msgid "On"
+msgstr ""
+
+msgctxt "#31181"
 msgid "On"
 msgstr ""
 
@@ -1243,7 +1587,15 @@ msgctxt "#32130"
 msgid "Classic"
 msgstr ""
 
+msgctxt "#31182"
+msgid "Classic"
+msgstr ""
+
 msgctxt "#32140"
+msgid "Shut Down"
+msgstr ""
+
+msgctxt "#31183"
 msgid "Shut Down"
 msgstr ""
 
@@ -1251,7 +1603,15 @@ msgctxt "#32141"
 msgid "Restart"
 msgstr ""
 
+msgctxt "#31184"
+msgid "Restart"
+msgstr ""
+
 msgctxt "#32142"
+msgid "Quit Kodi"
+msgstr ""
+
+msgctxt "#31185"
 msgid "Quit Kodi"
 msgstr ""
 
@@ -1259,7 +1619,15 @@ msgctxt "#32143"
 msgid "Reload UI"
 msgstr ""
 
+msgctxt "#31186"
+msgid "Reload UI"
+msgstr ""
+
 msgctxt "#32144"
+msgid "Edit Spaces"
+msgstr ""
+
+msgctxt "#31187"
 msgid "Edit Spaces"
 msgstr ""
 
@@ -1267,7 +1635,15 @@ msgctxt "#32145"
 msgid "Unavailable"
 msgstr ""
 
+msgctxt "#31188"
+msgid "Unavailable"
+msgstr ""
+
 msgctxt "#32146"
+msgid "Return"
+msgstr ""
+
+msgctxt "#31189"
 msgid "Return"
 msgstr ""
 
@@ -1275,7 +1651,15 @@ msgctxt "#32147"
 msgid "Back to Video"
 msgstr ""
 
+msgctxt "#31190"
+msgid "Back to Video"
+msgstr ""
+
 msgctxt "#32148"
+msgid "Close Panel"
+msgstr ""
+
+msgctxt "#31191"
 msgid "Close Panel"
 msgstr ""
 
@@ -1283,7 +1667,15 @@ msgctxt "#32149"
 msgid "Host System"
 msgstr ""
 
+msgctxt "#31192"
+msgid "Host System"
+msgstr ""
+
 msgctxt "#32150"
+msgid "Hardware & Net"
+msgstr ""
+
+msgctxt "#31193"
 msgid "Hardware & Net"
 msgstr ""
 
@@ -1291,7 +1683,15 @@ msgctxt "#32151"
 msgid "Add / Reorder"
 msgstr ""
 
+msgctxt "#31194"
+msgid "Add / Reorder"
+msgstr ""
+
 msgctxt "#32152"
+msgid "Exit App"
+msgstr ""
+
+msgctxt "#31195"
 msgid "Exit App"
 msgstr ""
 
@@ -1299,7 +1699,15 @@ msgctxt "#32153"
 msgid "Appearance & Liquid Glass"
 msgstr ""
 
+msgctxt "#31196"
+msgid "Appearance & Liquid Glass"
+msgstr ""
+
 msgctxt "#32154"
+msgid "Accounts & Sources Hub"
+msgstr ""
+
+msgctxt "#31197"
 msgid "Accounts & Sources Hub"
 msgstr ""
 
@@ -1307,7 +1715,15 @@ msgctxt "#32155"
 msgid "Settings"
 msgstr ""
 
+msgctxt "#31198"
+msgid "Settings"
+msgstr ""
+
 msgctxt "#32156"
+msgid "Search"
+msgstr ""
+
+msgctxt "#31199"
 msgid "Search"
 msgstr ""
 
@@ -1315,7 +1731,15 @@ msgctxt "#32160"
 msgid "Recently Watched"
 msgstr ""
 
+msgctxt "#31201"
+msgid "Recently Watched"
+msgstr ""
+
 msgctxt "#32161"
+msgid "My Favourites"
+msgstr ""
+
+msgctxt "#31202"
 msgid "My Favourites"
 msgstr ""
 
@@ -1323,7 +1747,15 @@ msgctxt "#32162"
 msgid "Cloud & Libraries"
 msgstr ""
 
+msgctxt "#31204"
+msgid "Cloud & Libraries"
+msgstr ""
+
 msgctxt "#32163"
+msgid "Accounts & Tools"
+msgstr ""
+
+msgctxt "#31206"
 msgid "Accounts & Tools"
 msgstr ""
 
@@ -1331,7 +1763,15 @@ msgctxt "#32164"
 msgid "Accounts & Sources"
 msgstr ""
 
+msgctxt "#31207"
+msgid "Accounts & Sources"
+msgstr ""
+
 msgctxt "#32165"
+msgid "Library"
+msgstr ""
+
+msgctxt "#31210"
 msgid "Library"
 msgstr ""
 
@@ -1339,7 +1779,15 @@ msgctxt "#32166"
 msgid "System File Manager"
 msgstr ""
 
+msgctxt "#31211"
+msgid "System File Manager"
+msgstr ""
+
 msgctxt "#32167"
+msgid "Setup Guide & Check"
+msgstr ""
+
+msgctxt "#31212"
 msgid "Setup Guide & Check"
 msgstr ""
 
@@ -1347,7 +1795,15 @@ msgctxt "#32168"
 msgid "Enter title to search movies, shows, anime & cast"
 msgstr ""
 
+msgctxt "#31213"
+msgid "Enter title to search movies, shows, anime & cast"
+msgstr ""
+
 msgctxt "#32169"
+msgid "All Titles"
+msgstr ""
+
+msgctxt "#31214"
 msgid "All Titles"
 msgstr ""
 
@@ -1355,7 +1811,15 @@ msgctxt "#32170"
 msgid "Trending Now"
 msgstr ""
 
+msgctxt "#31215"
+msgid "Trending Now"
+msgstr ""
+
 msgctxt "#32171"
+msgid "Select File Version"
+msgstr ""
+
+msgctxt "#31216"
 msgid "Select File Version"
 msgstr ""
 
@@ -1363,7 +1827,15 @@ msgctxt "#32172"
 msgid "Series & Cast Works"
 msgstr ""
 
+msgctxt "#31217"
+msgid "Series & Cast Works"
+msgstr ""
+
 msgctxt "#32173"
+msgid "Trailer"
+msgstr ""
+
+msgctxt "#31218"
 msgid "Trailer"
 msgstr ""
 
@@ -1371,7 +1843,15 @@ msgctxt "#32174"
 msgid "My Rating"
 msgstr ""
 
+msgctxt "#31219"
+msgid "My Rating"
+msgstr ""
+
 msgctxt "#32175"
+msgid "Versions"
+msgstr ""
+
+msgctxt "#31220"
 msgid "Versions"
 msgstr ""
 
@@ -1379,7 +1859,15 @@ msgctxt "#32176"
 msgid "Refresh Info"
 msgstr ""
 
+msgctxt "#31221"
+msgid "Refresh Info"
+msgstr ""
+
 msgctxt "#32177"
+msgid "Cast & Crew"
+msgstr ""
+
+msgctxt "#31222"
 msgid "Cast & Crew"
 msgstr ""
 
@@ -1387,7 +1875,15 @@ msgctxt "#32178"
 msgid "Director"
 msgstr ""
 
+msgctxt "#31223"
+msgid "Director"
+msgstr ""
+
 msgctxt "#32179"
+msgid "Cast"
+msgstr ""
+
+msgctxt "#31224"
 msgid "Cast"
 msgstr ""
 
@@ -1395,7 +1891,15 @@ msgctxt "#32180"
 msgid "Add & Manage Sources"
 msgstr ""
 
+msgctxt "#31225"
+msgid "Add & Manage Sources"
+msgstr ""
+
 msgctxt "#32181"
+msgid "Personal Cloud"
+msgstr ""
+
+msgctxt "#31226"
 msgid "Personal Cloud"
 msgstr ""
 
@@ -1403,7 +1907,15 @@ msgctxt "#32182"
 msgid "Cloud accounts · CD2 mounts · LAN shares"
 msgstr ""
 
+msgctxt "#31227"
+msgid "Cloud accounts · CD2 mounts · LAN shares"
+msgstr ""
+
 msgctxt "#32183"
+msgid "Browse cloud files"
+msgstr ""
+
+msgctxt "#31228"
 msgid "Browse cloud files"
 msgstr ""
 
@@ -1411,7 +1923,15 @@ msgctxt "#32184"
 msgid "Open media folder"
 msgstr ""
 
+msgctxt "#31229"
+msgid "Open media folder"
+msgstr ""
+
 msgctxt "#32185"
+msgid "Resume Playback"
+msgstr ""
+
+msgctxt "#31230"
 msgid "Resume Playback"
 msgstr ""
 
@@ -1419,7 +1939,15 @@ msgctxt "#32186"
 msgid "+ Add Source"
 msgstr ""
 
+msgctxt "#31231"
+msgid "+ Add Source"
+msgstr ""
+
 msgctxt "#32187"
+msgid "Filter"
+msgstr ""
+
+msgctxt "#31232"
 msgid "Filter"
 msgstr ""
 
@@ -1427,7 +1955,15 @@ msgctxt "#32188"
 msgid "Check Updates"
 msgstr ""
 
+msgctxt "#31233"
+msgid "Check Updates"
+msgstr ""
+
 msgctxt "#32189"
+msgid "Years"
+msgstr ""
+
+msgctxt "#31234"
 msgid "Years"
 msgstr ""
 
@@ -1435,7 +1971,15 @@ msgctxt "#32190"
 msgid "Genres"
 msgstr ""
 
+msgctxt "#31235"
+msgid "Genres"
+msgstr ""
+
 msgctxt "#32191"
+msgid "Regions & Languages"
+msgstr ""
+
+msgctxt "#31236"
 msgid "Regions & Languages"
 msgstr ""
 
@@ -1443,7 +1987,15 @@ msgctxt "#32192"
 msgid "Collections"
 msgstr ""
 
+msgctxt "#31237"
+msgid "Collections"
+msgstr ""
+
 msgctxt "#32193"
+msgid "Networks"
+msgstr ""
+
+msgctxt "#31238"
 msgid "Networks"
 msgstr ""
 
@@ -1451,7 +2003,15 @@ msgctxt "#32194"
 msgid "Trending"
 msgstr ""
 
+msgctxt "#31239"
+msgid "Trending"
+msgstr ""
+
 msgctxt "#32195"
+msgid "Airing Today"
+msgstr ""
+
+msgctxt "#31240"
 msgid "Airing Today"
 msgstr ""
 
@@ -1459,7 +2019,15 @@ msgctxt "#32196"
 msgid "Popular"
 msgstr ""
 
+msgctxt "#31241"
+msgid "Popular"
+msgstr ""
+
 msgctxt "#32197"
+msgid "Next 7 Days"
+msgstr ""
+
+msgctxt "#31242"
 msgid "Next 7 Days"
 msgstr ""
 
@@ -1467,7 +2035,15 @@ msgctxt "#32198"
 msgid "Popular Anime"
 msgstr ""
 
+msgctxt "#31243"
+msgid "Popular Anime"
+msgstr ""
+
 msgctxt "#32199"
+msgid "Top Rated Anime"
+msgstr ""
+
+msgctxt "#31244"
 msgid "Top Rated Anime"
 msgstr ""
 
@@ -1475,7 +2051,15 @@ msgctxt "#32200"
 msgid "Anime Archive"
 msgstr ""
 
+msgctxt "#31245"
+msgid "Anime Archive"
+msgstr ""
+
 msgctxt "#32201"
+msgid "Media & Libraries"
+msgstr ""
+
+msgctxt "#31246"
 msgid "Media & Libraries"
 msgstr ""
 
@@ -1483,7 +2067,15 @@ msgctxt "#32202"
 msgid "Seasons"
 msgstr ""
 
+msgctxt "#31247"
+msgid "Seasons"
+msgstr ""
+
 msgctxt "#32203"
+msgid "Episodes"
+msgstr ""
+
+msgctxt "#31248"
 msgid "Episodes"
 msgstr ""
 
@@ -1491,7 +2083,15 @@ msgctxt "#32204"
 msgid "Poster Catalog   ·   Personal Cloud   ·   Local Mounts & LAN Shares"
 msgstr ""
 
+msgctxt "#31249"
+msgid "Poster Catalog   ·   Personal Cloud   ·   Local Mounts & LAN Shares"
+msgstr ""
+
 msgctxt "#32205"
+msgid "Catalog temporarily failed to load — select a card below to retry"
+msgstr ""
+
+msgctxt "#31250"
 msgid "Catalog temporarily failed to load — select a card below to retry"
 msgstr ""
 
@@ -1499,7 +2099,15 @@ msgctxt "#32210"
 msgid "Subtitles"
 msgstr ""
 
+msgctxt "#31251"
+msgid "Subtitles"
+msgstr ""
+
 msgctxt "#32211"
+msgid "Audio"
+msgstr ""
+
+msgctxt "#31252"
 msgid "Audio"
 msgstr ""
 
@@ -1507,7 +2115,15 @@ msgctxt "#32212"
 msgid "Video"
 msgstr ""
 
+msgctxt "#31253"
+msgid "Video"
+msgstr ""
+
 msgctxt "#32213"
+msgid "More"
+msgstr ""
+
+msgctxt "#31254"
 msgid "More"
 msgstr ""
 
@@ -1515,7 +2131,15 @@ msgctxt "#32214"
 msgid "OK Enter jump time   ·   ↓ Controls"
 msgstr ""
 
+msgctxt "#31255"
+msgid "OK Enter jump time   ·   ↓ Controls"
+msgstr ""
+
 msgctxt "#32215"
+msgid "Previous"
+msgstr ""
+
+msgctxt "#31256"
 msgid "Previous"
 msgstr ""
 
@@ -1523,7 +2147,15 @@ msgctxt "#32216"
 msgid "Previous chapter / previous queue item"
 msgstr ""
 
+msgctxt "#31257"
+msgid "Previous chapter / previous queue item"
+msgstr ""
+
 msgctxt "#32217"
+msgid "Rewind"
+msgstr ""
+
+msgctxt "#31258"
 msgid "Rewind"
 msgstr ""
 
@@ -1531,7 +2163,15 @@ msgctxt "#32218"
 msgid "Forward"
 msgstr ""
 
+msgctxt "#31259"
+msgid "Forward"
+msgstr ""
+
 msgctxt "#32219"
+msgid "Next"
+msgstr ""
+
+msgctxt "#31260"
 msgid "Next"
 msgstr ""
 
@@ -1539,7 +2179,15 @@ msgctxt "#32220"
 msgid "Next chapter / next queue item (not next episode)"
 msgstr ""
 
+msgctxt "#31261"
+msgid "Next chapter / next queue item (not next episode)"
+msgstr ""
+
 msgctxt "#32221"
+msgid "Stop"
+msgstr ""
+
+msgctxt "#31262"
 msgid "Stop"
 msgstr ""
 
@@ -1547,7 +2195,15 @@ msgctxt "#32222"
 msgid "Stop playback and return"
 msgstr ""
 
+msgctxt "#31263"
+msgid "Stop playback and return"
+msgstr ""
+
 msgctxt "#32223"
+msgid "Signal & Codec"
+msgstr ""
+
+msgctxt "#31264"
 msgid "Signal & Codec"
 msgstr ""
 
@@ -1555,7 +2211,15 @@ msgctxt "#32224"
 msgid "Chapters & Bookmarks"
 msgstr ""
 
+msgctxt "#31265"
+msgid "Chapters & Bookmarks"
+msgstr ""
+
 msgctxt "#32225"
+msgid "Dolby Vision VS10"
+msgstr ""
+
+msgctxt "#31266"
 msgid "Dolby Vision VS10"
 msgstr ""
 
@@ -1563,7 +2227,15 @@ msgctxt "#32226"
 msgid "Play Speed"
 msgstr ""
 
+msgctxt "#31267"
+msgid "Play Speed"
+msgstr ""
+
 msgctxt "#32227"
+msgid "Find Subtitles"
+msgstr ""
+
+msgctxt "#31268"
 msgid "Find Subtitles"
 msgstr ""
 
@@ -1571,7 +2243,15 @@ msgctxt "#32228"
 msgid "Chapter selection & bookmarks"
 msgstr ""
 
+msgctxt "#31269"
+msgid "Chapter selection & bookmarks"
+msgstr ""
+
 msgctxt "#32229"
+msgid "Signal Info"
+msgstr ""
+
+msgctxt "#31270"
 msgid "Signal Info"
 msgstr ""
 
@@ -1579,7 +2259,15 @@ msgctxt "#32230"
 msgid "Color Management"
 msgstr ""
 
+msgctxt "#31271"
+msgid "Color Management"
+msgstr ""
+
 msgctxt "#32231"
+msgid "Disc Menu"
+msgstr ""
+
+msgctxt "#31272"
 msgid "Disc Menu"
 msgstr ""
 
@@ -1587,7 +2275,15 @@ msgctxt "#32232"
 msgid "Blu-ray / DVD disc menu"
 msgstr ""
 
+msgctxt "#31273"
+msgid "Blu-ray / DVD disc menu"
+msgstr ""
+
 msgctxt "#32233"
+msgid "3D Mode"
+msgstr ""
+
+msgctxt "#31274"
 msgid "3D Mode"
 msgstr ""
 
@@ -1595,7 +2291,15 @@ msgctxt "#32234"
 msgid "Debug Overlay"
 msgstr ""
 
+msgctxt "#31275"
+msgid "Debug Overlay"
+msgstr ""
+
 msgctxt "#32235"
+msgid "Live decoder, frame drops & A/V sync"
+msgstr ""
+
+msgctxt "#31276"
 msgid "Live decoder, frame drops & A/V sync"
 msgstr ""
 
@@ -1603,7 +2307,15 @@ msgctxt "#32236"
 msgid "Control Center · Settings · Spaces · Power"
 msgstr ""
 
+msgctxt "#31277"
+msgid "Control Center · Settings · Spaces · Power"
+msgstr ""
+
 msgctxt "#32237"
+msgid "Subtitle Settings"
+msgstr ""
+
+msgctxt "#31278"
 msgid "Subtitle Settings"
 msgstr ""
 
@@ -1611,7 +2323,15 @@ msgctxt "#32238"
 msgid "Audio Settings"
 msgstr ""
 
+msgctxt "#31279"
+msgid "Audio Settings"
+msgstr ""
+
 msgctxt "#32239"
+msgid "[COLOR ok]✓[/COLOR] Current track   ·   ↑↓ Select   ·   OK Apply"
+msgstr ""
+
+msgctxt "#31280"
 msgid "[COLOR ok]✓[/COLOR] Current track   ·   ↑↓ Select   ·   OK Apply"
 msgstr ""
 
@@ -1619,7 +2339,15 @@ msgctxt "#32240"
 msgid "Keep Original Format"
 msgstr ""
 
+msgctxt "#31281"
+msgid "Keep Original Format"
+msgstr ""
+
 msgctxt "#32241"
+msgid "No conversion"
+msgstr ""
+
+msgctxt "#31282"
 msgid "No conversion"
 msgstr ""
 
@@ -1627,7 +2355,15 @@ msgctxt "#32242"
 msgid "Convert to SDR"
 msgstr ""
 
+msgctxt "#31283"
+msgid "Convert to SDR"
+msgstr ""
+
 msgctxt "#32243"
+msgid "Convert to HDR10"
+msgstr ""
+
+msgctxt "#31284"
 msgid "Convert to HDR10"
 msgstr ""
 
@@ -1635,7 +2371,15 @@ msgctxt "#32244"
 msgid "Convert to Dolby Vision"
 msgstr ""
 
+msgctxt "#31285"
+msgid "Convert to Dolby Vision"
+msgstr ""
+
 msgctxt "#32245"
+msgid "VS10 conversion is unavailable for the current player or source"
+msgstr ""
+
+msgctxt "#31286"
 msgid "VS10 conversion is unavailable for the current player or source"
 msgstr ""
 
@@ -1643,7 +2387,15 @@ msgctxt "#32246"
 msgid "Return to Playback"
 msgstr ""
 
+msgctxt "#31287"
+msgid "Return to Playback"
+msgstr ""
+
 msgctxt "#32247"
+msgid "Source"
+msgstr ""
+
+msgctxt "#31288"
 msgid "Source"
 msgstr ""
 
@@ -1651,7 +2403,15 @@ msgctxt "#32248"
 msgid "Select output format"
 msgstr ""
 
+msgctxt "#31289"
+msgid "Select output format"
+msgstr ""
+
 msgctxt "#32250"
+msgid "Chinese"
+msgstr ""
+
+msgctxt "#31290"
 msgid "Chinese"
 msgstr ""
 
@@ -1659,7 +2419,15 @@ msgctxt "#32251"
 msgid "Simplified Chinese"
 msgstr ""
 
+msgctxt "#31291"
+msgid "Simplified Chinese"
+msgstr ""
+
 msgctxt "#32252"
+msgid "Traditional Chinese"
+msgstr ""
+
+msgctxt "#31292"
 msgid "Traditional Chinese"
 msgstr ""
 
@@ -1667,7 +2435,15 @@ msgctxt "#32253"
 msgid "English"
 msgstr ""
 
+msgctxt "#31293"
+msgid "English"
+msgstr ""
+
 msgctxt "#32254"
+msgid "Japanese"
+msgstr ""
+
+msgctxt "#31294"
 msgid "Japanese"
 msgstr ""
 
@@ -1675,7 +2451,15 @@ msgctxt "#32255"
 msgid "Korean"
 msgstr ""
 
+msgctxt "#31295"
+msgid "Korean"
+msgstr ""
+
 msgctxt "#32256"
+msgid "French"
+msgstr ""
+
+msgctxt "#31296"
 msgid "French"
 msgstr ""
 
@@ -1683,7 +2467,15 @@ msgctxt "#32257"
 msgid "German"
 msgstr ""
 
+msgctxt "#31297"
+msgid "German"
+msgstr ""
+
 msgctxt "#32258"
+msgid "Spanish"
+msgstr ""
+
+msgctxt "#31298"
 msgid "Spanish"
 msgstr ""
 
@@ -1691,7 +2483,15 @@ msgctxt "#32259"
 msgid "Italian"
 msgstr ""
 
+msgctxt "#31302"
+msgid "Italian"
+msgstr ""
+
 msgctxt "#32260"
+msgid "Russian"
+msgstr ""
+
+msgctxt "#31304"
 msgid "Russian"
 msgstr ""
 
@@ -1699,7 +2499,15 @@ msgctxt "#32261"
 msgid "Thai"
 msgstr ""
 
+msgctxt "#31305"
+msgid "Thai"
+msgstr ""
+
 msgctxt "#32262"
+msgid "Portuguese"
+msgstr ""
+
+msgctxt "#31306"
 msgid "Portuguese"
 msgstr ""
 
@@ -1707,7 +2515,15 @@ msgctxt "#32263"
 msgid "Unlabeled"
 msgstr ""
 
+msgctxt "#31307"
+msgid "Unlabeled"
+msgstr ""
+
 msgctxt "#32264"
+msgid "Player"
+msgstr ""
+
+msgctxt "#31310"
 msgid "Player"
 msgstr ""
 
@@ -1715,7 +2531,15 @@ msgctxt "#32265"
 msgid "Media"
 msgstr ""
 
+msgctxt "#31311"
+msgid "Media"
+msgstr ""
+
 msgctxt "#32266"
+msgid "Live TV"
+msgstr ""
+
+msgctxt "#31312"
 msgid "Live TV"
 msgstr ""
 
@@ -1723,7 +2547,15 @@ msgctxt "#32267"
 msgid "Services"
 msgstr ""
 
+msgctxt "#31313"
+msgid "Services"
+msgstr ""
+
 msgctxt "#32268"
+msgid "Interface"
+msgstr ""
+
+msgctxt "#31314"
 msgid "Interface"
 msgstr ""
 
@@ -1731,7 +2563,15 @@ msgctxt "#32269"
 msgid "System"
 msgstr ""
 
+msgctxt "#31315"
+msgid "System"
+msgstr ""
+
 msgctxt "#32270"
+msgid "Changes apply immediately · Back to close"
+msgstr ""
+
+msgctxt "#31316"
 msgid "Changes apply immediately · Back to close"
 msgstr ""
 
@@ -1739,7 +2579,15 @@ msgctxt "#32271"
 msgid "↑↓ Select   ·   ← → Adjust   ·   Back to close"
 msgstr ""
 
+msgctxt "#31317"
+msgid "↑↓ Select   ·   ← → Adjust   ·   Back to close"
+msgstr ""
+
 msgctxt "#32272"
+msgid "Select Episode"
+msgstr ""
+
+msgctxt "#31318"
 msgid "Select Episode"
 msgstr ""
 
@@ -1747,7 +2595,15 @@ msgctxt "#32273"
 msgid "Seasons & Episodes"
 msgstr ""
 
+msgctxt "#31321"
+msgid "Seasons & Episodes"
+msgstr ""
+
 msgctxt "#32274"
+msgid "Resume · Pick Source"
+msgstr ""
+
+msgctxt "#31323"
 msgid "Resume · Pick Source"
 msgstr ""
 
@@ -1755,7 +2611,15 @@ msgctxt "#32275"
 msgid "Pick Source"
 msgstr ""
 
+msgctxt "#31324"
+msgid "Pick Source"
+msgstr ""
+
 msgctxt "#32276"
+msgid "Raw File"
+msgstr ""
+
+msgctxt "#31328"
 msgid "Raw File"
 msgstr ""
 
@@ -1763,7 +2627,15 @@ msgctxt "#32277"
 msgid "Series · Season"
 msgstr ""
 
+msgctxt "#31332"
+msgid "Series · Season"
+msgstr ""
+
 msgctxt "#32278"
+msgid "Series · Episode"
+msgstr ""
+
+msgctxt "#31333"
 msgid "Series · Episode"
 msgstr ""
 
@@ -1771,7 +2643,15 @@ msgctxt "#32279"
 msgid "Dolby Vision"
 msgstr ""
 
+msgctxt "#31334"
+msgid "Dolby Vision"
+msgstr ""
+
 msgctxt "#32280"
+msgid "Paused"
+msgstr ""
+
+msgctxt "#31335"
 msgid "Paused"
 msgstr ""
 
@@ -1779,7 +2659,15 @@ msgctxt "#32281"
 msgid "Playback Speed"
 msgstr ""
 
+msgctxt "#31336"
+msgid "Playback Speed"
+msgstr ""
+
 msgctxt "#32282"
+msgid "Fast Forward / Rewind"
+msgstr ""
+
+msgctxt "#31337"
 msgid "Fast Forward / Rewind"
 msgstr ""
 
@@ -1787,7 +2675,15 @@ msgctxt "#32283"
 msgid "Paused   ·   Press OK to resume before changing speed"
 msgstr ""
 
+msgctxt "#31338"
+msgid "Paused   ·   Press OK to resume before changing speed"
+msgstr ""
+
 msgctxt "#32284"
+msgid "← Slower   ·   → Faster   ·   OK Normal speed"
+msgstr ""
+
+msgctxt "#31339"
 msgid "← Slower   ·   → Faster   ·   OK Normal speed"
 msgstr ""
 
@@ -1795,7 +2691,15 @@ msgctxt "#32285"
 msgid "← Rewind   ·   → Fast Forward   ·   OK Normal speed"
 msgstr ""
 
+msgctxt "#31340"
+msgid "← Rewind   ·   → Fast Forward   ·   OK Normal speed"
+msgstr ""
+
 msgctxt "#32286"
+msgid "Back closes panel and keeps current speed"
+msgstr ""
+
+msgctxt "#31341"
 msgid "Back closes panel and keeps current speed"
 msgstr ""
 
@@ -1803,7 +2707,15 @@ msgctxt "#32287"
 msgid "Audible tempo is unsupported by current player[CR]Use FF / Rewind to seek; Back when done"
 msgstr ""
 
+msgctxt "#31342"
+msgid "Audible tempo is unsupported by current player[CR]Use FF / Rewind to seek; Back when done"
+msgstr ""
+
 msgctxt "#32288"
+msgid "Pause"
+msgstr ""
+
+msgctxt "#31343"
 msgid "Pause"
 msgstr ""
 
@@ -1811,7 +2723,15 @@ msgctxt "#32289"
 msgid "Back 10s"
 msgstr ""
 
+msgctxt "#31344"
+msgid "Back 10s"
+msgstr ""
+
 msgctxt "#32290"
+msgid "Forward 30s"
+msgstr ""
+
+msgctxt "#31345"
 msgid "Forward 30s"
 msgstr ""
 
@@ -1819,7 +2739,15 @@ msgctxt "#32291"
 msgid "Seeking unavailable for current stream"
 msgstr ""
 
+msgctxt "#31346"
+msgid "Seeking unavailable for current stream"
+msgstr ""
+
 msgctxt "#32292"
+msgid "Pause unavailable for current stream"
+msgstr ""
+
+msgctxt "#31347"
 msgid "Pause unavailable for current stream"
 msgstr ""
 
@@ -1827,7 +2755,15 @@ msgctxt "#32293"
 msgid "Reading tracks…"
 msgstr ""
 
+msgctxt "#31348"
+msgid "Reading tracks…"
+msgstr ""
+
 msgctxt "#32294"
+msgid "Tracks temporarily unavailable — reopen panel to retry"
+msgstr ""
+
+msgctxt "#31349"
 msgid "Tracks temporarily unavailable — reopen panel to retry"
 msgstr ""
 
@@ -1835,7 +2771,15 @@ msgctxt "#32295"
 msgid "No selectable tracks"
 msgstr ""
 
+msgctxt "#31350"
+msgid "No selectable tracks"
+msgstr ""
+
 msgctxt "#32296"
+msgid "Dolby Atmos"
+msgstr ""
+
+msgctxt "#31357"
 msgid "Dolby Atmos"
 msgstr ""
 
@@ -1843,7 +2787,15 @@ msgctxt "#32297"
 msgid "Dolby Digital+"
 msgstr ""
 
+msgctxt "#31358"
+msgid "Dolby Digital+"
+msgstr ""
+
 msgctxt "#32298"
+msgid "Dolby Digital"
+msgstr ""
+
+msgctxt "#31359"
 msgid "Dolby Digital"
 msgstr ""
 
@@ -1851,7 +2803,15 @@ msgctxt "#32299"
 msgid "Dolby TrueHD"
 msgstr ""
 
+msgctxt "#31363"
+msgid "Dolby TrueHD"
+msgstr ""
+
 msgctxt "#32300"
+msgid "Hide Subtitles"
+msgstr ""
+
+msgctxt "#31364"
 msgid "Hide Subtitles"
 msgstr ""
 
@@ -1859,7 +2819,15 @@ msgctxt "#32301"
 msgid "Show Subtitles"
 msgstr ""
 
+msgctxt "#31365"
+msgid "Show Subtitles"
+msgstr ""
+
 msgctxt "#32302"
+msgid "Subtitles Off"
+msgstr ""
+
+msgctxt "#31366"
 msgid "Subtitles Off"
 msgstr ""
 
@@ -1867,7 +2835,15 @@ msgctxt "#32303"
 msgid "Subtitles On"
 msgstr ""
 
+msgctxt "#31367"
+msgid "Subtitles On"
+msgstr ""
+
 msgctxt "#32304"
+msgid "No Subtitles"
+msgstr ""
+
+msgctxt "#31368"
 msgid "No Subtitles"
 msgstr ""
 
@@ -1875,7 +2851,15 @@ msgctxt "#32310"
 msgid "Clear Watch History"
 msgstr ""
 
+msgctxt "#31369"
+msgid "Clear Watch History"
+msgstr ""
+
 msgctxt "#32311"
+msgid "Remove all recent watch history entries"
+msgstr ""
+
+msgctxt "#31370"
 msgid "Remove all recent watch history entries"
 msgstr ""
 
@@ -1883,7 +2867,15 @@ msgctxt "#32312"
 msgid "Loading watch history"
 msgstr ""
 
+msgctxt "#31371"
+msgid "Loading watch history"
+msgstr ""
+
 msgctxt "#32313"
+msgid "No watch history yet"
+msgstr ""
+
+msgctxt "#31372"
 msgid "No watch history yet"
 msgstr ""
 
@@ -1891,7 +2883,15 @@ msgctxt "#32314"
 msgid "Loading movie library"
 msgstr ""
 
+msgctxt "#31373"
+msgid "Loading movie library"
+msgstr ""
+
 msgctxt "#32315"
+msgid "No movies in library yet"
+msgstr ""
+
+msgctxt "#31374"
 msgid "No movies in library yet"
 msgstr ""
 
@@ -1899,7 +2899,15 @@ msgctxt "#32316"
 msgid "Loading TV library"
 msgstr ""
 
+msgctxt "#31375"
+msgid "Loading TV library"
+msgstr ""
+
 msgctxt "#32317"
+msgid "No TV shows in library yet"
+msgstr ""
+
+msgctxt "#31376"
 msgid "No TV shows in library yet"
 msgstr ""
 
@@ -1907,7 +2915,15 @@ msgctxt "#32318"
 msgid "Loading favourites"
 msgstr ""
 
+msgctxt "#31377"
+msgid "Loading favourites"
+msgstr ""
+
 msgctxt "#32319"
+msgid "No favourites yet"
+msgstr ""
+
+msgctxt "#31378"
 msgid "No favourites yet"
 msgstr ""
 
@@ -1915,7 +2931,15 @@ msgctxt "#32320"
 msgid "Loading poster catalog"
 msgstr ""
 
+msgctxt "#31379"
+msgid "Loading poster catalog"
+msgstr ""
+
 msgctxt "#32321"
+msgid "Poster catalog not indexed yet"
+msgstr ""
+
+msgctxt "#31380"
 msgid "Poster catalog not indexed yet"
 msgstr ""
 
@@ -1923,7 +2947,15 @@ msgctxt "#32322"
 msgid "Loading library sources"
 msgstr ""
 
+msgctxt "#31381"
+msgid "Loading library sources"
+msgstr ""
+
 msgctxt "#32323"
+msgid "No items"
+msgstr ""
+
+msgctxt "#31382"
 msgid "No items"
 msgstr ""
 
@@ -1931,7 +2963,15 @@ msgctxt "#32324"
 msgid "Recently watched movies and episodes appear here in chronological order."
 msgstr ""
 
+msgctxt "#31383"
+msgid "Recently watched movies and episodes appear here in chronological order."
+msgstr ""
+
 msgctxt "#32325"
+msgid "Movies added from the detail page appear here as a poster wall."
+msgstr ""
+
+msgctxt "#31384"
 msgid "Movies added from the detail page appear here as a poster wall."
 msgstr ""
 
@@ -1939,7 +2979,15 @@ msgctxt "#32326"
 msgid "TV shows added from the detail page appear here as a poster wall."
 msgstr ""
 
+msgctxt "#31385"
+msgid "TV shows added from the detail page appear here as a poster wall."
+msgstr ""
+
 msgctxt "#32327"
+msgid "Open the context menu on any title or folder to add it to Favourites."
+msgstr ""
+
+msgctxt "#31386"
 msgid "Open the context menu on any title or folder to add it to Favourites."
 msgstr ""
 
@@ -1947,7 +2995,15 @@ msgctxt "#32328"
 msgid "Connect cloud drives or media libraries to browse indexed works here."
 msgstr ""
 
+msgctxt "#31387"
+msgid "Connect cloud drives or media libraries to browse indexed works here."
+msgstr ""
+
 msgctxt "#32329"
+msgid "Manage cloud drives, NAS shares, and media servers from Accounts & Sources."
+msgstr ""
+
+msgctxt "#31388"
 msgid "Manage cloud drives, NAS shares, and media servers from Accounts & Sources."
 msgstr ""
 
@@ -1955,7 +3011,15 @@ msgctxt "#32330"
 msgid "Select a category on the left to browse."
 msgstr ""
 
+msgctxt "#31389"
+msgid "Select a category on the left to browse."
+msgstr ""
+
 msgctxt "#32331"
+msgid "Watch History"
+msgstr ""
+
+msgctxt "#31424"
 msgid "Watch History"
 msgstr ""
 
@@ -1963,7 +3027,15 @@ msgctxt "#32332"
 msgid "Up Next"
 msgstr ""
 
+msgctxt "#31425"
+msgid "Up Next"
+msgstr ""
+
 msgctxt "#32333"
+msgid "History entry · Play from start only"
+msgstr ""
+
+msgctxt "#31426"
 msgid "History entry · Play from start only"
 msgstr ""
 
@@ -1971,7 +3043,15 @@ msgctxt "#32334"
 msgid "Nothing in progress yet"
 msgstr ""
 
+msgctxt "#31427"
+msgid "Nothing in progress yet"
+msgstr ""
+
 msgctxt "#32335"
+msgid "Watch history temporarily unavailable"
+msgstr ""
+
+msgctxt "#31428"
 msgid "Watch history temporarily unavailable"
 msgstr ""
 
@@ -1979,7 +3059,15 @@ msgctxt "#32336"
 msgid "Syncing with Home; you can use the left menu anytime."
 msgstr ""
 
+msgctxt "#31429"
+msgid "Syncing with Home; you can use the left menu anytime."
+msgstr ""
+
 msgctxt "#32337"
+msgid "Pick a title from Home to start; unfinished titles stay here."
+msgstr ""
+
+msgctxt "#31437"
 msgid "Pick a title from Home to start; unfinished titles stay here."
 msgstr ""
 
@@ -1987,7 +3075,15 @@ msgctxt "#32338"
 msgid "History was not cleared; retry from Continue Watching on the left."
 msgstr ""
 
+msgctxt "#31438"
+msgid "History was not cleared; retry from Continue Watching on the left."
+msgstr ""
+
 msgctxt "#32339"
+msgid "Open Continue Watching on the left to view or retry."
+msgstr ""
+
+msgctxt "#31439"
 msgid "Open Continue Watching on the left to view or retry."
 msgstr ""
 
@@ -1995,7 +3091,15 @@ msgctxt "#32340"
 msgid "Done"
 msgstr ""
 
+msgctxt "#31440"
+msgid "Done"
+msgstr ""
+
 msgctxt "#32341"
+msgid "Backspace"
+msgstr ""
+
+msgctxt "#31441"
 msgid "Backspace"
 msgstr ""
 
@@ -2003,7 +3107,15 @@ msgctxt "#32342"
 msgid "Add-ons"
 msgstr ""
 
+msgctxt "#31442"
+msgid "Add-ons"
+msgstr ""
+
 msgctxt "#32343"
+msgid "Installed add-ons, tools & repositories"
+msgstr ""
+
+msgctxt "#31443"
 msgid "Installed add-ons, tools & repositories"
 msgstr ""
 
@@ -2011,7 +3123,15 @@ msgctxt "#32344"
 msgid "Saved titles, shows & shortcuts"
 msgstr ""
 
+msgctxt "#31444"
+msgid "Saved titles, shows & shortcuts"
+msgstr ""
+
 msgctxt "#32345"
+msgid "File Manager"
+msgstr ""
+
+msgctxt "#31445"
 msgid "File Manager"
 msgstr ""
 
@@ -2019,7 +3139,15 @@ msgctxt "#32346"
 msgid "Web Management URL"
 msgstr ""
 
+msgctxt "#31446"
+msgid "Web Management URL"
+msgstr ""
+
 msgctxt "#32347"
+msgid "CPU"
+msgstr ""
+
+msgctxt "#31447"
 msgid "CPU"
 msgstr ""
 
@@ -2027,7 +3155,15 @@ msgctxt "#32348"
 msgid "Memory"
 msgstr ""
 
+msgctxt "#31448"
+msgid "Memory"
+msgstr ""
+
 msgctxt "#32349"
+msgid "Video Decoding"
+msgstr ""
+
+msgctxt "#31449"
 msgid "Video Decoding"
 msgstr ""
 
@@ -2035,7 +3171,15 @@ msgctxt "#32350"
 msgid "Frame Rate"
 msgstr ""
 
+msgctxt "#31450"
+msgid "Frame Rate"
+msgstr ""
+
 msgctxt "#32351"
+msgid "Codec"
+msgstr ""
+
+msgctxt "#31451"
 msgid "Codec"
 msgstr ""
 
@@ -2043,7 +3187,15 @@ msgctxt "#32352"
 msgid "Pixel Format"
 msgstr ""
 
+msgctxt "#31452"
+msgid "Pixel Format"
+msgstr ""
+
 msgctxt "#32353"
+msgid "Aspect Ratio"
+msgstr ""
+
+msgctxt "#31453"
 msgid "Aspect Ratio"
 msgstr ""
 
@@ -2051,7 +3203,15 @@ msgctxt "#32354"
 msgid "Live Bitrate"
 msgstr ""
 
+msgctxt "#31454"
+msgid "Live Bitrate"
+msgstr ""
+
 msgctxt "#32355"
+msgid "Decode Queue"
+msgstr ""
+
+msgctxt "#31455"
 msgid "Decode Queue"
 msgstr ""
 
@@ -2059,7 +3219,15 @@ msgctxt "#32356"
 msgid "HDR & Dolby Vision"
 msgstr ""
 
+msgctxt "#31456"
+msgid "HDR & Dolby Vision"
+msgstr ""
+
 msgctxt "#32357"
+msgid "Source Format"
+msgstr ""
+
+msgctxt "#31457"
 msgid "Source Format"
 msgstr ""
 
@@ -2067,7 +3235,15 @@ msgctxt "#32358"
 msgid "Output Format"
 msgstr ""
 
+msgctxt "#31458"
+msgid "Output Format"
+msgstr ""
+
 msgctxt "#32359"
+msgid "L1 Luminance"
+msgstr ""
+
+msgctxt "#31459"
 msgid "L1 Luminance"
 msgstr ""
 
@@ -2075,7 +3251,15 @@ msgctxt "#32360"
 msgid "L5 Active Area"
 msgstr ""
 
+msgctxt "#31460"
+msgid "L5 Active Area"
+msgstr ""
+
 msgctxt "#32361"
+msgid "Mastering Luminance"
+msgstr ""
+
+msgctxt "#31461"
 msgid "Mastering Luminance"
 msgstr ""
 
@@ -2083,7 +3267,15 @@ msgctxt "#32362"
 msgid "EOTF / Gamut"
 msgstr ""
 
+msgctxt "#31462"
+msgid "EOTF / Gamut"
+msgstr ""
+
 msgctxt "#32363"
+msgid "Audio & Subtitles"
+msgstr ""
+
+msgctxt "#31463"
 msgid "Audio & Subtitles"
 msgstr ""
 
@@ -2091,7 +3283,15 @@ msgctxt "#32364"
 msgid "Audio Codec"
 msgstr ""
 
+msgctxt "#31464"
+msgid "Audio Codec"
+msgstr ""
+
 msgctxt "#32365"
+msgid "Sample Format"
+msgstr ""
+
+msgctxt "#31465"
 msgid "Sample Format"
 msgstr ""
 
@@ -2099,7 +3299,15 @@ msgctxt "#32366"
 msgid "Audio Decoder"
 msgstr ""
 
+msgctxt "#31466"
+msgid "Audio Decoder"
+msgstr ""
+
 msgctxt "#32367"
+msgid "Current Subtitle"
+msgstr ""
+
+msgctxt "#31467"
 msgid "Current Subtitle"
 msgstr ""
 
@@ -2107,7 +3315,15 @@ msgctxt "#32368"
 msgid "Output & System"
 msgstr ""
 
+msgctxt "#31468"
+msgid "Output & System"
+msgstr ""
+
 msgctxt "#32369"
+msgid "Display Mode"
+msgstr ""
+
+msgctxt "#31469"
 msgid "Display Mode"
 msgstr ""
 
@@ -2115,7 +3331,15 @@ msgctxt "#32370"
 msgid "Render FPS"
 msgstr ""
 
+msgctxt "#31470"
+msgid "Render FPS"
+msgstr ""
+
 msgctxt "#32371"
+msgid "Buffer Level"
+msgstr ""
+
+msgctxt "#31471"
 msgid "Buffer Level"
 msgstr ""
 
@@ -2123,7 +3347,15 @@ msgctxt "#32372"
 msgid "Add Bookmark"
 msgstr ""
 
+msgctxt "#31472"
+msgid "Add Bookmark"
+msgstr ""
+
 msgctxt "#32373"
+msgid "Clear Bookmarks"
+msgstr ""
+
+msgctxt "#31473"
 msgid "Clear Bookmarks"
 msgstr ""
 
@@ -2131,7 +3363,15 @@ msgctxt "#32374"
 msgid "Episode Bookmarks"
 msgstr ""
 
+msgctxt "#31474"
+msgid "Episode Bookmarks"
+msgstr ""
+
 msgctxt "#32375"
+msgid "No bookmarks yet — select Add Bookmark below to save the current timestamp"
+msgstr ""
+
+msgctxt "#31475"
 msgid "No bookmarks yet — select Add Bookmark below to save the current timestamp"
 msgstr ""
 
@@ -2139,7 +3379,15 @@ msgctxt "#32380"
 msgid "Check for bobbi TV Updates"
 msgstr ""
 
+msgctxt "#31476"
+msgid "Check for bobbi TV Updates"
+msgstr ""
+
 msgctxt "#32381"
+msgid "Automatic Updates"
+msgstr ""
+
+msgctxt "#31477"
 msgid "Automatic Updates"
 msgstr ""
 
@@ -2147,7 +3395,15 @@ msgctxt "#32382"
 msgid "Sort: Desc"
 msgstr ""
 
+msgctxt "#31478"
+msgid "Sort: Desc"
+msgstr ""
+
 msgctxt "#32383"
+msgid "Sort: Asc"
+msgstr ""
+
+msgctxt "#31479"
 msgid "Sort: Asc"
 msgstr ""
 
@@ -2155,7 +3411,15 @@ msgctxt "#32384"
 msgid "Accounts & Sources"
 msgstr ""
 
+msgctxt "#31480"
+msgid "Accounts & Sources"
+msgstr ""
+
 msgctxt "#32385"
+msgid "Cloud drives, media servers, phone QR setup, search sources & transfer"
+msgstr ""
+
+msgctxt "#31481"
 msgid "Cloud drives, media servers, phone QR setup, search sources & transfer"
 msgstr ""
 
@@ -2163,7 +3427,15 @@ msgctxt "#32386"
 msgid "Appearance & Home"
 msgstr ""
 
+msgctxt "#31482"
+msgid "Appearance & Home"
+msgstr ""
+
 msgctxt "#32387"
+msgid "Home layout, main menu, home rails, Liquid Glass & navigation style"
+msgstr ""
+
+msgctxt "#31483"
 msgid "Home layout, main menu, home rails, Liquid Glass & navigation style"
 msgstr ""
 
@@ -2171,7 +3443,15 @@ msgctxt "#32388"
 msgid "Playback & A/V"
 msgstr ""
 
+msgctxt "#31484"
+msgid "Playback & A/V"
+msgstr ""
+
 msgctxt "#32389"
+msgid "Resume, skip intro, auto subtitles, OSD controls & A/V output"
+msgstr ""
+
+msgctxt "#31485"
 msgid "Resume, skip intro, auto subtitles, OSD controls & A/V output"
 msgstr ""
 
@@ -2179,7 +3459,15 @@ msgctxt "#32390"
 msgid "Interface & Display"
 msgstr ""
 
+msgctxt "#31486"
+msgid "Interface & Display"
+msgstr ""
+
 msgctxt "#32391"
+msgid "UI language, TV display fit, motion & Kodi media library"
+msgstr ""
+
+msgctxt "#31487"
 msgid "UI language, TV display fit, motion & Kodi media library"
 msgstr ""
 
@@ -2187,7 +3475,15 @@ msgctxt "#32392"
 msgid "Add-ons & Tools"
 msgstr ""
 
+msgctxt "#31488"
+msgid "Add-ons & Tools"
+msgstr ""
+
 msgctxt "#32393"
+msgid "Video add-ons, repositories, Yatse remote, file manager & Kodi media"
+msgstr ""
+
+msgctxt "#31489"
 msgid "Video add-ons, repositories, Yatse remote, file manager & Kodi media"
 msgstr ""
 
@@ -2195,7 +3491,15 @@ msgctxt "#32394"
 msgid "Phone QR Setup & Management"
 msgstr ""
 
+msgctxt "#31490"
+msgid "Phone QR Setup & Management"
+msgstr ""
+
 msgctxt "#32395"
+msgid "Search & Scraper Sources"
+msgstr ""
+
+msgctxt "#31491"
 msgid "Search & Scraper Sources"
 msgstr ""
 
@@ -2203,7 +3507,15 @@ msgctxt "#32396"
 msgid "Quick Playback Preferences"
 msgstr ""
 
+msgctxt "#31492"
+msgid "Quick Playback Preferences"
+msgstr ""
+
 msgctxt "#32397"
+msgid "More Kodi Media & Tools"
+msgstr ""
+
+msgctxt "#31493"
 msgid "More Kodi Media & Tools"
 msgstr ""
 
@@ -2211,7 +3523,15 @@ msgctxt "#32398"
 msgid "About bobbi TV & Release Notes"
 msgstr ""
 
+msgctxt "#31494"
+msgid "About bobbi TV & Release Notes"
+msgstr ""
+
 msgctxt "#32399"
+msgid "en"
+msgstr ""
+
+msgctxt "#31495"
 msgid "en"
 msgstr ""
 
@@ -2227,7 +3547,15 @@ msgctxt "#32400"
 msgid "All add-on settings"
 msgstr ""
 
+msgctxt "#31496"
+msgid "All add-on settings"
+msgstr ""
+
 msgctxt "#32401"
+msgid "Off"
+msgstr ""
+
+msgctxt "#31497"
 msgid "Off"
 msgstr ""
 
@@ -2235,7 +3563,15 @@ msgctxt "#32402"
 msgid "Sidebar"
 msgstr ""
 
+msgctxt "#31498"
+msgid "Sidebar"
+msgstr ""
+
 msgctxt "#32403"
+msgid "Top Bar"
+msgstr ""
+
+msgctxt "#31499"
 msgid "Top Bar"
 msgstr ""
 
@@ -2243,7 +3579,15 @@ msgctxt "#32404"
 msgid "Navigation Bar Style"
 msgstr ""
 
+msgctxt "#31500"
+msgid "Navigation Bar Style"
+msgstr ""
+
 msgctxt "#32405"
+msgid "More Appearance & Interaction"
+msgstr ""
+
+msgctxt "#31502"
 msgid "More Appearance & Interaction"
 msgstr ""
 
@@ -2251,10 +3595,22 @@ msgctxt "#32406"
 msgid "bobbi Core Add-on Settings"
 msgstr ""
 
+msgctxt "#31507"
+msgid "bobbi Core Add-on Settings"
+msgstr ""
+
 msgctxt "#32407"
 msgid "Updates & System"
 msgstr ""
 
+msgctxt "#31508"
+msgid "Updates & System"
+msgstr ""
+
 msgctxt "#32408"
+msgid "Check updates, auto-update policy, recovery, diagnostics & system info"
+msgstr ""
+
+msgctxt "#31512"
 msgid "Check updates, auto-update policy, recovery, diagnostics & system info"
 msgstr ""

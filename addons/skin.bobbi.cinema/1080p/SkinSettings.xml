@@ -13,7 +13,7 @@
     <!-- Top-centered muted slate title -->
     <control type="label">
       <left>0</left><top>62</top><width>1920</width><height>62</height>
-      <label>$LOCALIZE[32110]</label>
+      <label>$LOCALIZE[31162]</label>
       <font>SettingsTitle50</font><textcolor>FF7C8088</textcolor>
       <align>center</align><aligny>center</aligny>
     </control>
@@ -50,20 +50,20 @@
       <include content="SkinToggle">
         <param name="id">9101</param><param name="setting">BobbiReduceMotion</param>
         <param name="reload">true</param>
-        <param name="label">$LOCALIZE[32111]</param>
-        <param name="hint">$LOCALIZE[32125]</param>
+        <param name="label">$LOCALIZE[31163]</param>
+        <param name="hint">$LOCALIZE[31177]</param>
       </include>
       <control type="group" id="9192">
         <width>780</width><height>56</height>
         <control type="label">
           <left>35</left><top>24</top><width>710</width><height>28</height>
-          <label>$LOCALIZE[32112]</label>
+          <label>$LOCALIZE[31164]</label>
           <font>SettingsSubhead25</font><textcolor>FF80848D</textcolor><aligny>center</aligny>
         </control>
       </control>
       <control type="radiobutton" id="9105">
         <left>0</left><top>0</top><width>780</width><height>66</height>
-        <label>$LOCALIZE[32113]</label>
+        <label>$LOCALIZE[31165]</label>
         <font>Label28</font><textcolor>FFF5F5F7</textcolor><focusedcolor>FF1D1D1F</focusedcolor>
         <textoffsetx>32</textoffsetx><aligny>center</aligny>
         <texturefocus colordiffuse="FFFFFFFF" border="33,0,33,0">bobbi/glass/capsule-66.png</texturefocus>
@@ -81,12 +81,12 @@
       <include content="SkinToggle">
         <param name="id">9106</param><param name="setting">BobbiLiquidGlassEnabled</param>
         <param name="glass">true</param>
-        <param name="label">$LOCALIZE[32114]</param>
-        <param name="hint">$LOCALIZE[32121]</param>
+        <param name="label">$LOCALIZE[31166]</param>
+        <param name="hint">$LOCALIZE[31173]</param>
       </include>
       <control type="button" id="9109">
         <left>0</left><top>0</top><width>780</width><height>66</height>
-        <label>$LOCALIZE[32083]</label>
+        <label>$LOCALIZE[31137]</label>
         <font>Label28</font><textcolor>FFF5F5F7</textcolor><focusedcolor>FF1D1D1F</focusedcolor>
         <textoffsetx>32</textoffsetx><aligny>center</aligny>
         <texturefocus colordiffuse="FFFFFFFF" border="33,0,33,0">bobbi/glass/capsule-66.png</texturefocus>
@@ -97,13 +97,13 @@
         <width>780</width><height>56</height>
         <control type="label">
           <left>35</left><top>24</top><width>710</width><height>28</height>
-          <label>$LOCALIZE[32115]</label>
+          <label>$LOCALIZE[31167]</label>
           <font>SettingsSubhead25</font><textcolor>FF80848D</textcolor><aligny>center</aligny>
         </control>
       </control>
       <control type="button" id="9108">
         <left>0</left><top>0</top><width>780</width><height>66</height>
-        <label>$LOCALIZE[32086]</label>
+        <label>$LOCALIZE[31139]</label>
         <font>Label28</font><textcolor>FFF5F5F7</textcolor><focusedcolor>FF1D1D1F</focusedcolor>
         <textoffsetx>32</textoffsetx><aligny>center</aligny>
         <texturefocus colordiffuse="FFFFFFFF" border="33,0,33,0">bobbi/glass/capsule-66.png</texturefocus>
@@ -112,7 +112,7 @@
       </control>
       <control type="button" id="9107">
         <left>0</left><top>0</top><width>780</width><height>66</height>
-        <label>$LOCALIZE[32087]</label>
+        <label>$LOCALIZE[31141]</label>
         <font>Label28</font><textcolor>FFF5F5F7</textcolor><focusedcolor>FF1D1D1F</focusedcolor>
         <textoffsetx>32</textoffsetx><aligny>center</aligny>
         <texturefocus colordiffuse="FFFFFFFF" border="33,0,33,0">bobbi/glass/capsule-66.png</texturefocus>
@@ -123,24 +123,24 @@
         <width>780</width><height>56</height>
         <control type="label">
           <left>35</left><top>24</top><width>710</width><height>28</height>
-          <label>$LOCALIZE[32116]</label>
+          <label>$LOCALIZE[31168]</label>
           <font>SettingsSubhead25</font><textcolor>FF80848D</textcolor><aligny>center</aligny>
         </control>
       </control>
       <include content="SkinToggle">
         <param name="id">9102</param><param name="setting">OSDAutoClose</param>
-        <param name="label">$LOCALIZE[32117]</param>
-        <param name="hint">$LOCALIZE[32126]</param>
+        <param name="label">$LOCALIZE[31169]</param>
+        <param name="hint">$LOCALIZE[31178]</param>
       </include>
       <include content="SkinToggle">
         <param name="id">9103</param><param name="setting">autovideotosdr</param><param name="invert">true</param>
-        <param name="label">$LOCALIZE[32118]</param>
-        <param name="hint">$LOCALIZE[32127]</param>
+        <param name="label">$LOCALIZE[31170]</param>
+        <param name="hint">$LOCALIZE[31179]</param>
       </include>
       <include content="SkinToggle">
         <param name="id">9104</param><param name="setting">backstopplay</param>
-        <param name="label">$LOCALIZE[32119]</param>
-        <param name="hint">$LOCALIZE[32128]</param>
+        <param name="label">$LOCALIZE[31171]</param>
+        <param name="hint">$LOCALIZE[31180]</param>
       </include>
     </control>
 

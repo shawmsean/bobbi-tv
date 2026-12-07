@@ -463,7 +463,7 @@
         </control>
         <control type="label">
           <left>117</left><top>50</top><width>100</width><height>60</height>
-          <label>$LOCALIZE[32000]</label>
+          <label>$LOCALIZE[31047]</label>
           <font>Capsule28</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny>
         </control>
       </control>
@@ -489,7 +489,7 @@
         </control>
         <control type="label">
           <left>117</left><top>50</top><width>88</width><height>60</height>
-          <label>$LOCALIZE[32005]</label>
+          <label>$LOCALIZE[31066]</label>
           <font>Capsule28</font><textcolor>FFFFFFFF</textcolor><aligny>center</aligny>
         </control>
       </control>
@@ -530,7 +530,7 @@
         </control>
         <control type="label">
           <left>120</left><top>55</top><width>132</width><height>50</height>
-          <label>$LOCALIZE[32000]</label>
+          <label>$LOCALIZE[31047]</label>
           <font>NavUser25</font><textcolor>text</textcolor><aligny>center</aligny>
         </control>
         <control type="label">
@@ -570,7 +570,7 @@
         <!-- Fixed bottom Tools & Power button (always visible & reachable even if all optional spaces are hidden) -->
         <control type="button" id="9730">
           <left>45</left><top>952</top><width>320</width><height>72</height>
-          <label>$LOCALIZE[32014]</label>
+          <label>$LOCALIZE[31075]</label>
           <font>Nav29</font>
           <textcolor>text</textcolor>
           <focusedcolor>on_focus</focusedcolor>
@@ -645,7 +645,7 @@
         <!-- Fixed Tools & Power capsule on TopNav -->
         <control type="button" id="9730">
           <left>1512</left><top>46</top><width>168</width><height>64</height>
-          <label>$LOCALIZE[32015]</label>
+          <label>$LOCALIZE[31052]</label>
           <font>Card26</font>
           <textcolor>text</textcolor>
           <focusedcolor>on_focus</focusedcolor>
@@ -1020,14 +1020,14 @@
         </control>
         <control type="label">
           <left>0</left><top>170</top><width>$PARAM[w]</width><height>32</height>
-          <label>$LOCALIZE[32058]</label>
+          <label>$LOCALIZE[31100]</label>
           <font>Card26</font><textcolor>FFF5F5F7</textcolor>
           <align>center</align><aligny>center</aligny>
           <visible>$EXP[BobbiIsRetry]</visible>
         </control>
         <control type="label">
           <left>0</left><top>204</top><width>$PARAM[w]</width><height>26</height>
-          <label>$LOCALIZE[32059]</label>
+          <label>$LOCALIZE[31105]</label>
           <font>CardSub22</font><textcolor>9CEBEBF5</textcolor>
           <align>center</align><aligny>center</aligny>
           <visible>$EXP[BobbiIsRetry]</visible>
@@ -1164,8 +1164,8 @@
     <param name="w">1760</param>
     <param name="loading">false</param>
     <param name="empty">false</param>
-    <param name="emptytitle">$LOCALIZE[32061]</param>
-    <param name="emptyhint">$LOCALIZE[32062]</param>
+    <param name="emptytitle">$LOCALIZE[31123]</param>
+    <param name="emptyhint">$LOCALIZE[31127]</param>
     <definition>
       <control type="group">
         <left>$PARAM[x]</left><top>$PARAM[y]</top><width>$PARAM[w]</width>
@@ -1183,7 +1183,7 @@
           </control>
           <control type="label">
             <left>72</left><top>0</top><width>1200</width><height>52</height>
-            <label>$LOCALIZE[32060]</label><font>Card26</font><textcolor>text2</textcolor><aligny>center</aligny>
+            <label>$LOCALIZE[31121]</label><font>Card26</font><textcolor>text2</textcolor><aligny>center</aligny>
           </control>
         </control>
         <control type="group">
