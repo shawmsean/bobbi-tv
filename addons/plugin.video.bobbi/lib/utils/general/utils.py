@@ -1144,7 +1144,8 @@ def tvdb_get(path, params=None):
 
 
 def set_pluging_category(heading: str):
-    setPluginCategory(ADDON_HANDLE, heading)
+    # Kodi 22 requires a strict int handle; _AddonHandle is only a proxy.
+    setPluginCategory(int(ADDON_HANDLE), heading)
 
 
 def set_content_type(mode, media_type="movies"):
