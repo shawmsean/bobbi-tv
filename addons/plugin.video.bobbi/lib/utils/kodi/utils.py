@@ -62,20 +62,24 @@ JACKTORR_ADDON = _get_jacktorr_addon()
 ADDON = xbmcaddon.Addon()
 
 
-class _AddonHandle:
-    """Dynamically resolves the Kodi plugin handle at call time.
+class _AddonHandle(int):
+    """Kodi plugin handle that also satisfies strict ``int`` checks.
 
-    With ``reuselanguageinvoker=true`` the Python interpreter is reused
-    across plugin invocations, so ``sys.argv[1]`` (set once at module
-    import) becomes stale.  This class resolves ``int(sys.argv[1])``
-    *every time* ``__index__`` is called — Kodi's C extension calls
-    ``__index__`` when it receives this object where an ``int`` is
-    expected (e.g. ``addDirectoryItems``, ``endOfDirectory``).
+    Kodi 22 (Piers) tightened the xbmcplugin/xbmcgui C-extension signatures:
+    ``setPluginCategory()`` and ``setContent()`` (and others) now reject any
+    object that is not a real ``int``, raising
+    ``TypeError: ... argument N of type 'int'``.  The previous pure-proxy
+    implementation only provided ``__index__``/``__int__``, which older Kodi
+    coerced but v22 no longer does.
+
+    Subclassing ``int`` keeps call sites natural (``addDirectoryItems(H, ...)``,
+    ``setContent(H, ...)``) while still resolving the live handle value, since
+    ``__new__`` reads ``sys.argv[1]`` each time an instance is created.
 
     Example
     -------
     >>> from lib.utils.kodi.utils import ADDON_HANDLE
-    >>> addDirectoryItems(ADDON_HANDLE, items)   # resolves correctly
+    >>> addDirectoryItems(ADDON_HANDLE, items)   # plain int subclass
     """
 
     @staticmethod
@@ -85,14 +89,14 @@ class _AddonHandle:
         except (IndexError, ValueError):
             return 0
 
+    def __new__(cls, *args, **kwargs):
+        return int.__new__(cls, cls._resolve())
+
     def __index__(self):
-        return self._resolve()
+        return int(self)
 
     def __int__(self):
-        return self._resolve()
-
-    def __eq__(self, other):
-        return self._resolve() == int(other)
+        return int.__int__(self)
 
 
 ADDON_HANDLE = _AddonHandle()

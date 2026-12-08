@@ -770,7 +770,14 @@ def handle_am6b_open_item(params):
         else:
             TmdbClient._show_tmdb_shows(metadata, mode, source_title, tmdb_id, media_type)
     except Exception as error:
+        import traceback
+        _tb = traceback.format_exc()
         kodilog("AM6B detail continuation failed: " + type(error).__name__, level=xbmc.LOGWARNING)
+        try:
+            with open(r"C:\Users\shawm\AppData\Roaming\Kodi\bobbi_attr_trace.txt", "a", encoding="utf-8") as _f:
+                _f.write(_tb + "\n")
+        except Exception:
+            pass
         from lib.utils.directory_failure import fail_directory
 
         return fail_directory()

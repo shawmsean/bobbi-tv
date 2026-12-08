@@ -2155,6 +2155,22 @@ class SourceSelectWindow(BaseRegularWindow):
         return self._anchor_matches(self._read_native_return_anchor(), request_id)
 
 
-for _name, _attr in SourceSelect.__dict__.items():
-    if not _name.startswith('__') and _name not in SourceSelectWindow.__dict__:
-        setattr(SourceSelectWindow, _name, _attr)
+# Kodi 22 (Piers) exposes xbmcgui window subclasses through SWIG's metaclass
+# (swig_runtime_data*.SwigPyObjectType).  That metaclass rejects every
+# post-creation attribute write, so both setattr() and type.__setattr__ fail:
+#   AttributeError: cannot modify read-only attribute ...
+#   TypeError: can't apply this __setattr__ to ...SwigPyObjectType object
+# Class creation is still permitted, so rebuild SourceSelectWindow as a new
+# class that inherits SourceSelect directly.  All shared methods then come
+# from the normal MRO — no attribute patching at all — while the window's own
+# overrides (supplied in the creation namespace) keep priority.
+_SOURCE_SELECT_WINDOW_OWN = {
+    _name: _attr
+    for _name, _attr in SourceSelectWindow.__dict__.items()
+    if _name != '__dict__' and _name != '__weakref__'
+}
+SourceSelectWindow = type(SourceSelectWindow)(
+    'SourceSelectWindow',
+    (SourceSelect, BaseRegularWindow),
+    _SOURCE_SELECT_WINDOW_OWN,
+)

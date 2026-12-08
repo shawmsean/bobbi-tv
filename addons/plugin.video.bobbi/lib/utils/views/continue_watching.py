@@ -270,10 +270,7 @@ def show_continue_watching(params=None):
     if params is None:
         params = {}
 
-    # Kodi 22 (Piers) requires a strict int handle for setPluginCategory;
-    # the _AddonHandle proxy only implements __index__/__int__, which older
-    # Kodi accepted but v22 no longer coerces. Resolve it explicitly here.
-    setPluginCategory(int(ADDON_HANDLE), translation(90200))
+    setPluginCategory(ADDON_HANDLE, translation(90200))
     setContent(ADDON_HANDLE, "videos")
 
     preview = params.get('resume_preview') == 'true'
